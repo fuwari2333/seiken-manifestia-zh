@@ -1,0 +1,8 @@
+/artwork/
+/history/
+*.asar
+*.asar.*
+*.zip
+SEIKEN-MANIFESTIA-zh-CN-Setup.exe
+__pycache__/
+*.pyc
